@@ -10,7 +10,7 @@ This newly developed software can read your thoughts and install software automa
  <a href="#license">License</a>
 
 <h1 id="installation">Installation</h1>
-<p>1. First 'Clear Your Mind!</p>
+<p>1. First "Clear Your Mind!"</p>
 <p>2. Then think about the software you want to install</p>
 <p>3. Next, say in your mind "Install Adobe"</p>
 
